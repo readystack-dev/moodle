@@ -1,6 +1,6 @@
 # GENERATED L-009 hermetic PHP build on Ubuntu's own packages (--network=none, SBOM+SLSA-attestation-producing).
 # Pinned ubuntu:24.04; vendored app source + the deb closure (Ubuntu's PHP 8.3, its extensions, Apache, runtime debs).
-FROM ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289
+FROM ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2
 ENV DEBIAN_FRONTEND=noninteractive APACHE_RUN_USER=www-data APACHE_RUN_GROUP=www-data APACHE_DOCUMENT_ROOT=/var/www/html/public
 RUN --mount=type=bind,source=vendored/debs,target=/tmp/debs \
     set --; for f in /tmp/debs/*.deb; do [ -e "$f" ] && set -- "$@" "$f"; done; \
@@ -33,7 +33,7 @@ RUN chmod 0755 /usr/local/bin/apache2-foreground && \
 RUN for sapi in apache2 cli; do \
       PHP_INI_SCAN_DIR=/etc/php/8.3/$sapi/conf.d php -c /etc/php/8.3/$sapi/php.ini -r '$m = array_map("strtolower", array_merge(get_loaded_extensions(), get_loaded_extensions(true))); $x = array_diff(array_slice($argv, 1), $m); if ($x) { fwrite(STDERR, "missing PHP extensions: " . implode(", ", $x) . "\n"); exit(1); }' "iconv" "mbstring" "curl" "openssl" "ctype" "zip" "zlib" "gd" "simplexml" "spl" "pcre" "dom" "xml" "xmlreader" "intl" "json" "hash" "fileinfo" "sodium" "filter" "tokenizer" "soap" "exif" "mysqli" "zend opcache" || { echo "for the $sapi configuration"; exit 1; }; \
     done
-ARG SOURCE_DATE_EPOCH=1795644309
+ARG SOURCE_DATE_EPOCH=1796191656
 RUN (getent passwd www-data >/dev/null 2>&1 || (groupadd -r www-data && useradd -r -g www-data -d /var/www/html www-data)) && \
     mkdir -p /var/www/moodledata /var/run/apache2 /var/lock/apache2 /var/log/apache2 && \
     : "${SOURCE_DATE_EPOCH:?SOURCE_DATE_EPOCH must be set for a reproducible build}" && \
@@ -49,7 +49,7 @@ RUN chown -R www-data:www-data /var/www/moodledata /var/run/apache2 /var/lock/ap
 LABEL org.opencontainers.image.title="Moodle"
 LABEL org.opencontainers.image.source="https://github.com/readystack-dev/moodle"
 LABEL org.opencontainers.image.licenses="GPL-3.0-or-later"
-LABEL org.opencontainers.image.version="v5.3.1-CE-ubuntu24.04-r2"
+LABEL org.opencontainers.image.version="v5.3.1-CE-ubuntu24.04-r3"
 LABEL org.opencontainers.image.description="Moodle — the world's open-source learning management system (GPL-3.0, PHP)."
 LABEL org.opencontainers.image.vendor="ReadyStack.dev"
 LABEL org.opencontainers.image.revision="cfe123f26fc7071981fe949cb16cd5a08a8234f1"

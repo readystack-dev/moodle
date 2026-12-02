@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:e4eb38b4f393108f2e2f2dae5e08f827957d03f77ecde56da2ba254518d8d108
-config_digest=sha256:d86f6828fe7da6497a95f1b5034ce3a45e1df0afc06ecf163ae66bbe245ac6ed
-tag=readystack/moodle:v5.3.1-CE-ubuntu24.04-r2
+image_manifest_digest=sha256:1c070986852cb7a2016a89d4ff46c2ce82a6fb091fdcfa1c4118173cf16014c9
+config_digest=sha256:33b46826c4f27c2302d157026baed163e7461e5a85f50853345815750c06b7b1
+tag=readystack/moodle:v5.3.1-CE-ubuntu24.04-r3
 probe_port=8080
 probe_path=/login/index.php
 probe_timeout=900
