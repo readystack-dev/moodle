@@ -97,7 +97,7 @@
     }
   ],
   "build_method": "source-rebuild-php",
-  "chain_id": 1366,
+  "chain_id": 1482,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -174,9 +174,9 @@
     ],
     "ref": "v5.3.1",
     "repo": "https://github.com/moodle/moodle",
-    "source_date_epoch": 1796191656,
+    "source_date_epoch": 1796397303,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v5.3.1-CE-ubuntu24.04-r3 was cut (2026-12-02T06:07:36Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit cfe123f26fc7, dated 2026-11-12T02:48:42Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v5.3.1-CE-ubuntu24.04-r4 was cut (2026-12-04T15:15:03Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit cfe123f26fc7, dated 2026-11-12T02:48:42Z (source.commit_epoch)."
   },
   "version": "v5.3.1"
 }
