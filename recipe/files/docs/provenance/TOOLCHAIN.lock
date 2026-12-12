@@ -21,24 +21,24 @@
       "reason": "CVE-2026-103111, CVE-2026-86145, CVE-2026-89156, CVE-2026-89157 \u2026: libpcre2-8-0 10.42-4ubuntu2.1 -> 10.42-4ubuntu2.2"
     },
     {
-      "min_version": "2.4.58-1ubuntu8.19",
+      "min_version": "2.4.58-1ubuntu8.21",
       "package": "apache2",
-      "reason": "UBUNTU-CVE-2026-119618: apache2 2.4.58-1ubuntu8.18 -> 2.4.58-1ubuntu8.19"
+      "reason": "UBUNTU-CVE-2026-137827: apache2 2.4.58-1ubuntu8.20 -> 2.4.58-1ubuntu8.21"
     },
     {
-      "min_version": "2.4.58-1ubuntu8.19",
+      "min_version": "2.4.58-1ubuntu8.21",
       "package": "apache2-bin",
-      "reason": "UBUNTU-CVE-2026-119618: apache2-bin 2.4.58-1ubuntu8.18 -> 2.4.58-1ubuntu8.19"
+      "reason": "UBUNTU-CVE-2026-137827: apache2-bin 2.4.58-1ubuntu8.20 -> 2.4.58-1ubuntu8.21"
     },
     {
-      "min_version": "2.4.58-1ubuntu8.19",
+      "min_version": "2.4.58-1ubuntu8.21",
       "package": "apache2-data",
-      "reason": "UBUNTU-CVE-2026-119618: apache2-data 2.4.58-1ubuntu8.18 -> 2.4.58-1ubuntu8.19"
+      "reason": "UBUNTU-CVE-2026-137827: apache2-data 2.4.58-1ubuntu8.20 -> 2.4.58-1ubuntu8.21"
     },
     {
-      "min_version": "2.4.58-1ubuntu8.19",
+      "min_version": "2.4.58-1ubuntu8.21",
       "package": "apache2-utils",
-      "reason": "UBUNTU-CVE-2026-119618: apache2-utils 2.4.58-1ubuntu8.18 -> 2.4.58-1ubuntu8.19"
+      "reason": "UBUNTU-CVE-2026-137827: apache2-utils 2.4.58-1ubuntu8.20 -> 2.4.58-1ubuntu8.21"
     },
     {
       "min_version": "5.38.2-3.2ubuntu0.7",
@@ -97,7 +97,7 @@
     }
   ],
   "build_method": "source-rebuild-php",
-  "chain_id": 1554,
+  "chain_id": 1589,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -174,9 +174,9 @@
     ],
     "ref": "v5.3.1",
     "repo": "https://github.com/moodle/moodle",
-    "source_date_epoch": 1796819379,
+    "source_date_epoch": 1796997734,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v5.3.1-CE-ubuntu24.04-r5 was cut (2026-12-09T12:29:39Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit cfe123f26fc7, dated 2026-11-12T02:48:42Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v5.3.1-CE-ubuntu24.04-r6 was cut (2026-12-11T14:02:14Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit cfe123f26fc7, dated 2026-11-12T02:48:42Z (source.commit_epoch)."
   },
   "version": "v5.3.1"
 }
