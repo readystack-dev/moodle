@@ -41,9 +41,9 @@
       "reason": "UBUNTU-CVE-2026-137827: apache2-utils 2.4.58-1ubuntu8.20 -> 2.4.58-1ubuntu8.21"
     },
     {
-      "min_version": "5.38.2-3.2ubuntu0.7",
+      "min_version": "5.38.2-3.2ubuntu0.8",
       "package": "libperl5.38t64",
-      "reason": "USN-9006-1: libperl5.38t64 5.38.2-3.2ubuntu0.6 -> 5.38.2-3.2ubuntu0.7"
+      "reason": "UBUNTU-CVE-2025-15649, UBUNTU-CVE-2026-148636, UBUNTU-CVE-2026-40558, USN-9806-1: libperl5.38t64 5.38.2-3.2ubuntu0.7 -> 5.38.2-3.2ubuntu0.8"
     },
     {
       "min_version": "5.38.2-3.2ubuntu0.7",
@@ -97,12 +97,12 @@
     }
   ],
   "build_method": "source-rebuild-php",
-  "chain_id": 1589,
+  "chain_id": 1648,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
+      "digest": "sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -174,9 +174,9 @@
     ],
     "ref": "v5.3.1",
     "repo": "https://github.com/moodle/moodle",
-    "source_date_epoch": 1796997734,
+    "source_date_epoch": 1797441848,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v5.3.1-CE-ubuntu24.04-r6 was cut (2026-12-11T14:02:14Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit cfe123f26fc7, dated 2026-11-12T02:48:42Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v5.3.1-CE-ubuntu24.04-r7 was cut (2026-12-16T17:24:08Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit cfe123f26fc7, dated 2026-11-12T02:48:42Z (source.commit_epoch)."
   },
   "version": "v5.3.1"
 }
