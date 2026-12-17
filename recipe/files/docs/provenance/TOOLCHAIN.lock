@@ -94,10 +94,20 @@
       "min_version": "2.1.28+dfsg1-5ubuntu3.2",
       "package": "libsasl2-modules-db",
       "reason": "USN-9275-1: libsasl2-modules-db 2.1.28+dfsg1-5ubuntu3.1 -> 2.1.28+dfsg1-5ubuntu3.2"
+    },
+    {
+      "min_version": "1:4.13+dfsg1-4ubuntu3.4",
+      "package": "login",
+      "reason": "USN-9867-1: login 1:4.13+dfsg1-4ubuntu3.2 -> 1:4.13+dfsg1-4ubuntu3.4"
+    },
+    {
+      "min_version": "1:4.13+dfsg1-4ubuntu3.4",
+      "package": "passwd",
+      "reason": "USN-9867-1: passwd 1:4.13+dfsg1-4ubuntu3.2 -> 1:4.13+dfsg1-4ubuntu3.4"
     }
   ],
   "build_method": "source-rebuild-php",
-  "chain_id": 1648,
+  "chain_id": 1674,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -174,9 +184,9 @@
     ],
     "ref": "v5.3.1",
     "repo": "https://github.com/moodle/moodle",
-    "source_date_epoch": 1797441848,
+    "source_date_epoch": 1797530516,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v5.3.1-CE-ubuntu24.04-r7 was cut (2026-12-16T17:24:08Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit cfe123f26fc7, dated 2026-11-12T02:48:42Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v5.3.1-CE-ubuntu24.04-r8 was cut (2026-12-17T18:01:56Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit cfe123f26fc7, dated 2026-11-12T02:48:42Z (source.commit_epoch)."
   },
   "version": "v5.3.1"
 }
