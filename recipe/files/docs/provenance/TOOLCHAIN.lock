@@ -114,10 +114,30 @@
       "min_version": "8.5.0-2ubuntu10.17",
       "package": "libcurl4t64",
       "reason": "UBUNTU-CVE-2026-8926: libcurl4t64 8.5.0-2ubuntu10.16 -> 8.5.0-2ubuntu10.17"
+    },
+    {
+      "min_version": "1.20.1-6ubuntu2.13",
+      "package": "libgssapi-krb5-2",
+      "reason": "USN-9887-1: libgssapi-krb5-2 1.20.1-6ubuntu2.12 -> 1.20.1-6ubuntu2.13"
+    },
+    {
+      "min_version": "1.20.1-6ubuntu2.13",
+      "package": "libk5crypto3",
+      "reason": "USN-9887-1: libk5crypto3 1.20.1-6ubuntu2.12 -> 1.20.1-6ubuntu2.13"
+    },
+    {
+      "min_version": "1.20.1-6ubuntu2.13",
+      "package": "libkrb5-3",
+      "reason": "USN-9887-1: libkrb5-3 1.20.1-6ubuntu2.12 -> 1.20.1-6ubuntu2.13"
+    },
+    {
+      "min_version": "1.20.1-6ubuntu2.13",
+      "package": "libkrb5support0",
+      "reason": "USN-9887-1: libkrb5support0 1.20.1-6ubuntu2.12 -> 1.20.1-6ubuntu2.13"
     }
   ],
   "build_method": "source-rebuild-php",
-  "chain_id": 1701,
+  "chain_id": 1719,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -194,9 +214,9 @@
     ],
     "ref": "v5.3.1",
     "repo": "https://github.com/moodle/moodle",
-    "source_date_epoch": 1797617060,
+    "source_date_epoch": 1797919609,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v5.3.1-CE-ubuntu24.04-r9 was cut (2026-12-18T18:04:20Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit cfe123f26fc7, dated 2026-11-12T02:48:42Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v5.3.1-CE-ubuntu24.04-r10 was cut (2026-12-22T06:06:49Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit cfe123f26fc7, dated 2026-11-12T02:48:42Z (source.commit_epoch)."
   },
   "version": "v5.3.1"
 }
