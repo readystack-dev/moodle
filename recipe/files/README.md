@@ -1,6 +1,6 @@
-# Build kit for `readystack/moodle:v5.3.1-CE-ubuntu24.04-r10`
+# Build kit for `readystack/moodle:v5.3.1-CE-ubuntu24.04-r11`
 
-This archive rebuilds the linux/amd64 image `readystack/moodle:v5.3.1-CE-ubuntu24.04-r10` from its own contents, with the network off, and checks the result against the image digest ReadyStack published, `sha256:afd0f6054625afc535b27aa6d5817f9569cbadaa7f85476f36dbe7e3146b7816` (also in `TARGET_DIGEST.txt`). It holds everything the build needs, not the image itself.
+This archive rebuilds the linux/amd64 image `readystack/moodle:v5.3.1-CE-ubuntu24.04-r11` from its own contents, with the network off, and checks the result against the image digest ReadyStack published, `sha256:f0674d510fea162500cbbcab927613a1f0e7703cb176205af92e55e8bd5e2317` (also in `TARGET_DIGEST.txt`). It holds everything the build needs, not the image itself.
 
 Every release of this kit, its recipe and its defect issues are published at https://github.com/readystack-dev/moodle; the product page is https://readystack.dev/products/moodle.
 
@@ -9,8 +9,8 @@ Every release of this kit, its recipe and its defect issues are published at htt
 You need linux/amd64 Docker with `buildx` 0.30 or later, `jq` and `tar` (docs/REBUILD.md lists the rest, if any, and the hardware ReadyStack used).
 
 ```
-tar -xpzf ReadyStack-moodle-v5.3.1-CE-ubuntu24.04-r10.tar.gz    # -p keeps each file's mode
-cd v5.3.1-CE-ubuntu24.04-r10
+tar -xpzf ReadyStack-moodle-v5.3.1-CE-ubuntu24.04-r11.tar.gz    # -p keeps each file's mode
+cd v5.3.1-CE-ubuntu24.04-r11
 ./BUILD_OFFLINE.sh            # builds with the network off, from this archive alone
 ./VERIFY_OFFLINE.sh           # compares the rebuilt digest with the published one, then checks the image
 ```
@@ -25,8 +25,8 @@ ReadyStack signs this archive's `rebuild.json` with its release key once the fin
 
 ```
 curl -fsSLo ../cosign.pub https://readystack.dev/keys/cosign.pub
-curl -fsSLo ../ReadyStack-moodle-v5.3.1-CE-ubuntu24.04-r10.rebuild.json.sigstore https://readystack.dev/api/kit/moodle/v5.3.1-CE-ubuntu24.04-r10/files/ReadyStack-moodle-v5.3.1-CE-ubuntu24.04-r10.rebuild.json.sigstore
-python3 docs/rebuild-bundle/rebuild_bundle.py validate . --key ../cosign.pub --signature ../ReadyStack-moodle-v5.3.1-CE-ubuntu24.04-r10.rebuild.json.sigstore
+curl -fsSLo ../ReadyStack-moodle-v5.3.1-CE-ubuntu24.04-r11.rebuild.json.sigstore https://readystack.dev/api/kit/moodle/v5.3.1-CE-ubuntu24.04-r11/files/ReadyStack-moodle-v5.3.1-CE-ubuntu24.04-r11.rebuild.json.sigstore
+python3 docs/rebuild-bundle/rebuild_bundle.py validate . --key ../cosign.pub --signature ../ReadyStack-moodle-v5.3.1-CE-ubuntu24.04-r11.rebuild.json.sigstore
 ```
 
 `validate` needs Python 3 and cosign. Without building anything it checks the signature over `rebuild.json`, every file's checksum, the tree hash over every file's path, mode and content, each base image layout's digest and the builder archive. `verify`, with the same arguments, also rebuilds with the builder's network egress blocked and exits 0 only when the rebuilt digest is the published one (docs/REBUILD.md).

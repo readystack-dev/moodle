@@ -16,16 +16,16 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1797919609,
-    "tree_hash": "sha256:fa4f92b75d044f4628dd084e24a211b34add236af256cc81b46a8a233ca919f4"
+    "source_date_epoch": 1798106692,
+    "tree_hash": "sha256:73066c03c7f719e98bb6d0010b76642a6134495faf945765bd2fd7ecd8b1a249"
   },
   "probe": {
     "skip": "this image needs db (not part of this archive); boot it with your own services as the admin handbook describes"
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:8444efef16d1027fd0db810b7e93e7993ecd62563360efff6330b8d18b8ee522",
-    "image_manifest_digest": "sha256:afd0f6054625afc535b27aa6d5817f9569cbadaa7f85476f36dbe7e3146b7816",
-    "name": "docker.io/readystack/moodle:v5.3.1-CE-ubuntu24.04-r10"
+    "config_digest": "sha256:a3160ce079800cc2ed01afc155c7fbdc22167d5fcf1921fedec278613d046043",
+    "image_manifest_digest": "sha256:f0674d510fea162500cbbcab927613a1f0e7703cb176205af92e55e8bd5e2317",
+    "name": "docker.io/readystack/moodle:v5.3.1-CE-ubuntu24.04-r11"
   }
 }
