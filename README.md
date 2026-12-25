@@ -2,17 +2,15 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fmoodle-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/moodle) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/moodle)](https://hub.docker.com/r/readystack/moodle) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/moodle) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fmoodle-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/moodle) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/moodle)](https://hub.docker.com/r/readystack/moodle)
 
 # Moodle: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/moodle:v5.3.1-CE-ubuntu24.04-r11`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/moodle:v5.3.1-CE-ubuntu24.04-r12`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [v5.3.1-CE-ubuntu24.04-r11](https://github.com/readystack-dev/moodle/releases/tag/v5.3.1-CE-ubuntu24.04-r11)
-- Image: [`docker.io/readystack/moodle:v5.3.1-CE-ubuntu24.04-r11`](https://hub.docker.com/r/readystack/moodle/tags), manifest digest `sha256:f0674d510fea162500cbbcab927613a1f0e7703cb176205af92e55e8bd5e2317`
+- Release: [v5.3.1-CE-ubuntu24.04-r12](https://github.com/readystack-dev/moodle/releases/tag/v5.3.1-CE-ubuntu24.04-r12)
+- Image: [`docker.io/readystack/moodle:v5.3.1-CE-ubuntu24.04-r12`](https://hub.docker.com/r/readystack/moodle/tags), manifest digest `sha256:5931e35646699aacad3ad5fc1d59395d7ba2abdd0ba11d17684d0357c73aedfa`
 - Product page: https://readystack.dev/products/moodle
-- Source and build recipe: https://readystack.dev/products/moodle/recipe
-- Build trail: https://readystack.dev/products/moodle/trail/v5.3.1-CE-ubuntu24.04-r11
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=moodle
 
 ## The image
@@ -29,23 +27,11 @@ A typical use: A company trains staff in several offices. In Moodle the training
 
 From the upstream project's own description: https://github.com/moodle/moodle, https://docs.moodle.org/en/About_Moodle, https://docs.moodle.org/en/Features.
 
-## This release
-
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-24 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
-  - Docker Scout counts 134 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
-- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
-- Runs as a non-root user (`www-data`).
-- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-24; the rebuilt image digest is the published one.
-- Base: Ubuntu 24.04.
-
-The current grade, measured again every day, is on https://readystack.dev/products/moodle.
-
 Moodle is distributed under its upstream licence (GPL-3.0-or-later); the kit contains upstream's source under that licence, and each vendored component under its own.
 
 ## Download
 
-From the [v5.3.1-CE-ubuntu24.04-r11 release](https://github.com/readystack-dev/moodle/releases/tag/v5.3.1-CE-ubuntu24.04-r11): `ReadyStack-moodle-v5.3.1-CE-ubuntu24.04-r11.tar.gz` (374.2 MB), SHA-256 `894610e830464f61630456258b6f70be9fb016523de72ca9683cd6f0ea8bb7f0`.
+From the [v5.3.1-CE-ubuntu24.04-r12 release](https://github.com/readystack-dev/moodle/releases/tag/v5.3.1-CE-ubuntu24.04-r12): `ReadyStack-moodle-v5.3.1-CE-ubuntu24.04-r12.tar.gz` (374.2 MB), SHA-256 `99a0c7d53e0d650157407e0dd0a5822bb33429fa9422271ed4ab903133196eb3`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +43,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-moodle-v5.3.1-CE-ubuntu24.04-r11.rebuild.json.sigstore ReadyStack-moodle-v5.3.1-CE-ubuntu24.04-r11.rebuild.json
+  --bundle ReadyStack-moodle-v5.3.1-CE-ubuntu24.04-r12.rebuild.json.sigstore ReadyStack-moodle-v5.3.1-CE-ubuntu24.04-r12.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-moodle-v5.3.1-CE-ubuntu24.04-r11.tar.gz
-cd v5.3.1-CE-ubuntu24.04-r11
+tar -xpzf ReadyStack-moodle-v5.3.1-CE-ubuntu24.04-r12.tar.gz
+cd v5.3.1-CE-ubuntu24.04-r12
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-moodle-v5.3.1-CE-ubuntu24.04-r11.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-moodle-v5.3.1-CE-ubuntu24.04-r12.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 
