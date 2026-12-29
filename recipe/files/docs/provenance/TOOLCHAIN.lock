@@ -106,9 +106,9 @@
       "reason": "USN-9867-1: passwd 1:4.13+dfsg1-4ubuntu3.2 -> 1:4.13+dfsg1-4ubuntu3.4"
     },
     {
-      "min_version": "8.5.0-2ubuntu10.17",
+      "min_version": "8.5.0-2ubuntu10.18",
       "package": "curl",
-      "reason": "UBUNTU-CVE-2026-8926: curl 8.5.0-2ubuntu10.16 -> 8.5.0-2ubuntu10.17"
+      "reason": "CVE-2026-8286, UBUNTU-CVE-2026-8286: curl 8.5.0-2ubuntu10.17 -> 8.5.0-2ubuntu10.18"
     },
     {
       "min_version": "8.5.0-2ubuntu10.17",
@@ -147,7 +147,7 @@
     }
   ],
   "build_method": "source-rebuild-php",
-  "chain_id": 1760,
+  "chain_id": 1807,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -224,9 +224,9 @@
     ],
     "ref": "v5.3.1",
     "repo": "https://github.com/moodle/moodle",
-    "source_date_epoch": 1798178605,
+    "source_date_epoch": 1798565269,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v5.3.1-CE-ubuntu24.04-r12 was cut (2026-12-25T06:03:25Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit cfe123f26fc7, dated 2026-11-12T02:48:42Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v5.3.1-CE-ubuntu24.04-r13 was cut (2026-12-29T17:27:49Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit cfe123f26fc7, dated 2026-11-12T02:48:42Z (source.commit_epoch)."
   },
   "version": "v5.3.1"
 }
